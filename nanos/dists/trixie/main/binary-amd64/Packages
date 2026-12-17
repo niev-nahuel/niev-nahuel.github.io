@@ -1,3 +1,20 @@
+Package: nanos-setup
+Version: 0.4.0
+Architecture: all
+Depends: bash, whiptail, pciutils, ca-certificates
+Maintainer: Nahuel <repo@nanos.local>
+Priority: optional
+Section: utils
+Filename: pool/main/n/nanos-setup/nanos-setup_0.4.0_all.deb
+Size: 10292
+SHA256: 45a9add1d6e351a7027fc03dd95db71139a4552b8d74c284d843b439b8b8da58
+SHA1: 8419bf1e54fb632bb30ee26adfc934dff68129cc
+MD5sum: 98e873358a32ca6faff93a16c19d1671
+Description: Asistente de configuración posterior a la instalación de nanOS
+ Permite instalar drivers, TLP, Bluetooth, impresión, editores, lenguajes,
+ utilidades, aplicaciones propias de nanOS (rpipe-viewer), Wine, ProtonUp-Qt
+ y repositorios/menú de Kali Linux.
+
 Package: rpipe-viewer
 Version: 0.1.0
 Architecture: amd64

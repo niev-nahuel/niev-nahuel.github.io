@@ -1,27 +1,27 @@
 Origin: nanOS
 Label: nanOS Personal Repository
 Codename: trixie
-Date: Thu, 17 Dec 2026 20:12:29 UTC
+Date: Thu, 17 Dec 2026 23:05:04 UTC
 Architectures: amd64
 Components: main
 Description: Repositorio personal de paquetes para nanOS (Debian 13 trixie)
 MD5Sum:
- ab4055bab5befec73742670b65a4a878 999 main/binary-amd64/Packages
- bc0b760e70430607435b199097e65e74 631 main/binary-amd64/Packages.gz
+ e2d8a77f277d2fe2e98a0575dba62069 1678 main/binary-amd64/Packages
+ 33d94a7dc667c4b9e44cd820e0680b13 972 main/binary-amd64/Packages.gz
  9b9d6bb27d8f6273bf6451328f1aedc4 159 main/binary-amd64/Release
  d41d8cd98f00b204e9800998ecf8427e 0 main/source/Sources
  7029066c27ac6f5ef18d660d5741979a 20 main/source/Sources.gz
  33e254c4c8313906b958a5d8023f8a3a 160 main/source/Release
 SHA1:
- 9f8b4486f3d86598a39f84f6ac9e97d0a836a8fd 999 main/binary-amd64/Packages
- 8aa2a91ab57b88b266fce33dec4ab239bedad155 631 main/binary-amd64/Packages.gz
+ 4a88582a16d3de5b3351034226f5d2fc9976c79d 1678 main/binary-amd64/Packages
+ 9989afe60415bab4ef115205416cdacc008c2c9c 972 main/binary-amd64/Packages.gz
  549524debc1824d28c395fc20246e775eb1cb15b 159 main/binary-amd64/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/source/Sources
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/source/Sources.gz
  72a8d88a91f29aeef50acea16f2ba711658eb7f5 160 main/source/Release
 SHA256:
- d9f8c6db0b2c41ed247830b626c569a20b077580df77b3de25837951e68c635a 999 main/binary-amd64/Packages
- e1dcf629fdb21279e0763789e2ebaf19a455f9e42e912a59bd76442aabcc98fb 631 main/binary-amd64/Packages.gz
+ f3eec5a5c392713e96c4545c0f5fb51df2f8cf9bc46cd07b4b570f3a6f7935ef 1678 main/binary-amd64/Packages
+ 3252cd1baca43570c5c053952dac414cdc8b045fcc095777da67ddc2e96fb29b 972 main/binary-amd64/Packages.gz
  76e9af13d1c89ca5a6b08cca9d244d1654af9ca2c0a4660796bbbc541c42c55d 159 main/binary-amd64/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/source/Sources
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/source/Sources.gz
