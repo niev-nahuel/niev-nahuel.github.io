@@ -1,0 +1,5 @@
+Component: main
+Origin: nanOS
+Label: nanOS Personal Repository
+Architecture: source
+Description: Repositorio personal de paquetes para nanOS (Debian 13 trixie)

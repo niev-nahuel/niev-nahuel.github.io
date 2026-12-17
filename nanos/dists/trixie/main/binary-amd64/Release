@@ -1,0 +1,5 @@
+Component: main
+Origin: nanOS
+Label: nanOS Personal Repository
+Architecture: amd64
+Description: Repositorio personal de paquetes para nanOS (Debian 13 trixie)

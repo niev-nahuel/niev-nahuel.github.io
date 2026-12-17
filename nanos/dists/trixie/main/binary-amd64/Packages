@@ -1,0 +1,21 @@
+Package: rpipe-viewer
+Version: 0.1.0
+Architecture: amd64
+Installed-Size: 7844
+Maintainer: Nahuel <nahuel@localhost>
+Homepage: https://github.com/niev-nahuel/rpipe-viewer
+Depends: libc6 (>= 2.39), libgcc-s1, libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libglib2.0-0t64 | libglib2.0-0, libpango-1.0-0, mpv, yt-dlp, ca-certificates
+Recommends: fonts-noto-color-emoji, nodejs | deno
+Priority: optional
+Section: video
+Filename: pool/main/r/rpipe-viewer/rpipe-viewer_0.1.0_amd64.deb
+Size: 1969626
+SHA256: 90923380c8bebff02b66cf993d659fc7378121b57efc048ee93d55aa406bee93
+SHA1: 37140844fe643cc5de437d7c040a6f422de017cd
+MD5sum: 390875d3231bc2ff4a902a67f3a98cb7
+Description: Lightweight YouTube client (Rust port of pipe-viewer)
+ rpipe-viewer is a lightweight YouTube client written in Rust, ported from
+ pipe-viewer. Includes both a CLI/TUI (rpipe-viewer) and a GTK3 desktop GUI
+ (rpipe-gtk-viewer) with InnerTube extraction, playlist playback with
+ background prefetching, and a video comments viewer.
+
